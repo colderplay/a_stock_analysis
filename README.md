@@ -1,6 +1,6 @@
 ##  参考学习 https://github.com/simonlin1212/a-stock-data
 
-# [a_stock_analysis](https://github.com/colderplay/a_stock_analysis)
+新增了  规则评分引擎，聚合行情/题材/资金流/龙虎榜/解禁等数据
 
 A 股全栈数据工具包 — 6 层架构 · 21 个端点 · 8 个数据源实测
 
@@ -437,6 +437,4 @@ This project provides data access tools only and does not constitute investment 
 
 [Apache License 2.0](./LICENSE)
 
-**Author:** Simon Lin · TikTok [@simonlin121212](https://www.tiktok.com/@simonlin121212) · Douyin "Simon林" · WeChat Official Account "硅基世纪"
 
-</details>
